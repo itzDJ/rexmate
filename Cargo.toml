@@ -1,0 +1,11 @@
+[package]
+name = "rexmate"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Chess where every square is its own Rex pane"
+
+[dependencies]
+libc = "0.2.191"
+resvg = { version = "0.50.0", default-features = false }
+shakmaty = "0.30.3"
